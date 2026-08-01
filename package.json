@@ -1,0 +1,14 @@
+{
+  "name": "it-quiz-app",
+  "version": "1.0.0",
+  "description": "信息技术每日三题 Quiz App",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo done"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/cli": "^6.2.1",
+    "@capacitor/core": "^6.2.1"
+  }
+}
